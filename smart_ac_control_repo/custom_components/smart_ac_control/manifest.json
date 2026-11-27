@@ -1,0 +1,11 @@
+{
+  "domain": "smart_ac_control",
+  "name": "Smart AC Control",
+  "version": "1.1.0",
+  "documentation": "https://github.com/YOUR_GITHUB_USER/smart_ac_control",
+  "issue_tracker": "https://github.com/YOUR_GITHUB_USER/smart_ac_control/issues",
+  "codeowners": ["@YOUR_GITHUB_USER"],
+  "config_flow": true,
+  "iot_class": "calculated",
+  "requirements": []
+}

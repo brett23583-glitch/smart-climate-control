@@ -1,0 +1,82 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Smart AC Control",
+        "description": "Choose your AC and sensors.",
+        "data": {
+          "climate_entity": "Air conditioner (climate entity)",
+          "indoor_sensor": "Indoor temperature sensor",
+          "outdoor_sensor": "Outdoor temperature sensor",
+          "window_sensors": "Window sensors (AC stops immediately)",
+          "door_sensors": "Door sensors (AC stops after delay)"
+        }
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Fan, swing and louver options are optional. Leave blank to not touch that setting.",
+        "data": {
+          "door_delay_minutes": "Door open delay (minutes)",
+          "cool_target": "Cooling target",
+          "heat_target": "Heating target",
+          "offpeak_offset": "Cheap-rate pre-cool/pre-heat offset",
+          "eco_offset": "Peak eco offset (used when AC isn't switched off at peak)",
+          "hysteresis": "Hysteresis",
+          "min_outdoor_for_cooling": "No cooling when outdoor is below",
+          "max_outdoor_for_heating": "No heating when outdoor is above",
+          "peak_off": "Turn AC off during peak (off = eco instead)",
+          "peak_start_hour": "Weekday peak starts (hour, 17 = 5pm)",
+          "peak_end_hour": "Weekday peak ends next morning (hour, 9 = 9am)",
+          "weekend_all_peak": "Saturday and Sunday are all peak",
+          "fan_mode_cheap": "Fan speed - cheap rate (e.g. auto, high)",
+          "fan_mode_peak_eco": "Fan speed - peak/eco",
+          "swing_mode_cheap": "Swing (vertical) - cheap rate",
+          "swing_mode_peak_eco": "Swing (vertical) - peak/eco",
+          "swing_horizontal_cheap": "Left/right louver swing - cheap rate",
+          "swing_horizontal_peak_eco": "Left/right louver swing - peak/eco"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This AC is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Smart AC Control devices",
+        "data": {
+          "climate_entity": "Air conditioner (climate entity)",
+          "indoor_sensor": "Indoor temperature sensor",
+          "outdoor_sensor": "Outdoor temperature sensor",
+          "window_sensors": "Window sensors (AC stops immediately)",
+          "door_sensors": "Door sensors (AC stops after delay)"
+        }
+      },
+      "settings": {
+        "title": "Smart AC Control settings",
+        "description": "Fan, swing and louver options are optional. Leave blank to not touch that setting.",
+        "data": {
+          "door_delay_minutes": "Door open delay (minutes)",
+          "cool_target": "Cooling target",
+          "heat_target": "Heating target",
+          "offpeak_offset": "Cheap-rate pre-cool/pre-heat offset",
+          "eco_offset": "Peak eco offset (used when AC isn't switched off at peak)",
+          "hysteresis": "Hysteresis",
+          "min_outdoor_for_cooling": "No cooling when outdoor is below",
+          "max_outdoor_for_heating": "No heating when outdoor is above",
+          "peak_off": "Turn AC off during peak (off = eco instead)",
+          "peak_start_hour": "Weekday peak starts (hour, 17 = 5pm)",
+          "peak_end_hour": "Weekday peak ends next morning (hour, 9 = 9am)",
+          "weekend_all_peak": "Saturday and Sunday are all peak",
+          "fan_mode_cheap": "Fan speed - cheap rate (e.g. auto, high)",
+          "fan_mode_peak_eco": "Fan speed - peak/eco",
+          "swing_mode_cheap": "Swing (vertical) - cheap rate",
+          "swing_mode_peak_eco": "Swing (vertical) - peak/eco",
+          "swing_horizontal_cheap": "Left/right louver swing - cheap rate",
+          "swing_horizontal_peak_eco": "Left/right louver swing - peak/eco"
+        }
+      }
+    }
+  }
+}
